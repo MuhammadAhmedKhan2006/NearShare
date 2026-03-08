@@ -26,11 +26,25 @@ A mobile app for the NearShare rental platform built with **React Native**, **Ta
 
 ## Run the App
 
+### Option A: Development Build (Recommended – no Expo Go version mismatch)
+
+1. **Build the development APK** (one-time setup):
+   ```bash
+   npx eas login          # Log in to Expo account (create one at expo.dev)
+   npm run build:preview:android
+   ```
+2. Download the APK from the link EAS provides and install on your device.
+3. Start the dev server and connect:
+   ```bash
+   npm start
+   ```
+4. Scan the QR code with your custom app (or shake device → enter URL).
+
+### Option B: Expo Go (requires matching SDK version)
+
 ```bash
 npm start
 ```
-
-Then:
 - Press `a` for Android emulator
 - Press `w` for web
 - Scan QR code with Expo Go on your phone
