@@ -1,62 +1,76 @@
 # NearShare - React Native Mobile App
 
-A mobile app for the NearShare rental platform built with **React Native**, **Tailwind CSS** (via theme-based styling), and **JavaScript**. The UI matches the provided designs exactly.
+A **mobile app** for the NearShare rental platform built with React Native and Expo. Designed for **Android** (and iOS).
 
 ## Features
 
-- **Full Navigation** - All screens connected with proper navigation flow
-- **Dark / Light Mode** - Toggle button on Home and Sign Up screens
-- **Screens Included:**
-  - Login & Sign Up (auth flow)
-  - Home (categories, nearby items, search)
-  - Add Item (list new items)
-  - My Items (manage listed items)
-  - My Bookings (active bookings & history)
-  - Profile (stats, settings, sign out)
-  - Notifications
-  - Item Detail
-  - Booking Calendar
+- Full navigation, dark/light mode
+- Login, Sign Up, Home, Add Item, My Items, My Bookings, Profile, Notifications
 
-## Tech Stack
+## Run on Android
 
-- React Native (Expo)
-- React Navigation (Stack + Bottom Tabs)
-- JavaScript
-- Tailwind-inspired theme (colors, spacing from designs)
+### Option 1: Android Studio Emulator
 
-## Run the App
-
-### Option A: Development Build (Recommended – no Expo Go version mismatch)
-
-1. **Build the development APK** (one-time setup):
+1. Install **Android Studio** and set up an Android emulator.
+2. Open terminal in the project folder:
    ```bash
-   npx eas login          # Log in to Expo account (create one at expo.dev)
-   npm run build:preview:android
-   ```
-2. Download the APK from the link EAS provides and install on your device.
-3. Start the dev server and connect:
-   ```bash
+   cd nearshare-app
+   npm install
    npm start
    ```
-4. Scan the QR code with your custom app (or shake device → enter URL).
+3. Press **`a`** to open on the Android emulator.
 
-### Option B: Expo Go (requires matching SDK version)
+### Option 2: Physical Android Device (Expo Go)
+
+1. Install **Expo Go** from the Play Store.
+2. Run:
+   ```bash
+   cd nearshare-app
+   npm install
+   npm start
+   ```
+3. Scan the QR code with Expo Go.
+
+### Option 3: Custom APK (Development Build)
 
 ```bash
+npx eas-cli login
+npx eas-cli build --profile preview --platform android
+```
+
+Install the APK from the download link EAS provides.
+
+## Quick Start
+
+```bash
+cd nearshare-app
+npm install
 npm start
 ```
-- Press `a` for Android emulator
-- Press `w` for web
-- Scan QR code with Expo Go on your phone
 
-## Project Structure
+Then press **`a`** for Android emulator.
+
+## Project Structure (for GitHub)
 
 ```
 nearshare-app/
-├── App.js                 # Root, navigation, providers
-├── src/
-│   ├── components/        # Icon, IconButton
-│   ├── context/           # ThemeContext, AuthContext
-│   ├── screens/           # All screen components
-│   ├── theme.js           # Colors, theme tokens
+├── App.js
+├── app.json
+├── eas.json
+├── index.js
+├── package.json
+├── package-lock.json
+├── README.md
+├── .gitignore
+├── assets/
+│   ├── icon.png
+│   ├── splash-icon.png
+│   └── ...
+└── src/
+    ├── components/
+    ├── context/
+    ├── screens/
+    └── theme.js
 ```
+
+**Excluded by .gitignore:** `node_modules/`, `.expo/`, `web-build/`, `dist/`
