@@ -1,0 +1,65 @@
+import React from 'react';
+import { MaterialCommunityIcons } from '@expo/vector-icons';
+
+const iconMap = {
+  share_location: 'share-variant',
+  light_mode: 'white-balance-sunny',
+  dark_mode: 'moon-waning-crescent',
+  notifications: 'bell-outline',
+  search: 'magnify',
+  arrow_back: 'arrow-left',
+  add: 'plus',
+  home: 'home',
+  chat_bubble: 'chat-outline',
+  history: 'history',
+  person: 'account',
+  inventory_2: 'package-variant',
+  edit: 'pencil',
+  delete: 'delete-outline',
+  explore: 'compass-outline',
+  settings: 'cog',
+  verified_user: 'shield-check',
+  payments: 'credit-card-outline',
+  security: 'shield-account',
+  help: 'help-circle-outline',
+  logout: 'logout',
+  location_on: 'map-marker',
+  star: 'star',
+  expand_more: 'chevron-down',
+  tune: 'tune',
+  construction: 'hammer',
+  devices: 'devices',
+  menu_book: 'book-open',
+  sports_tennis: 'tennis',
+  stroller: 'baby-carriage',
+  event_note: 'calendar-text',
+  schedule: 'calendar-clock',
+  share: 'share-variant',
+  add_a_photo: 'camera-plus-outline',
+  info: 'information-outline',
+  check_circle: 'check-circle',
+  visibility: 'eye-outline',
+  share_reviews: 'share-variant',
+  chevron_right: 'chevron-right',
+  more_vert: 'dots-vertical',
+  shield: 'shield-check',
+  verified: 'check-decagonal',
+  arrow_forward: 'arrow-right',
+  lock_person: 'lock-outline',
+  help_center: 'help-circle-outline',
+  outbox: 'inbox-arrow-up',
+  move_to_inbox: 'inbox-arrow-down',
+  calendar_today: 'calendar-today',
+  house: 'home',
+  menu: 'menu',
+  map: 'map-outline',
+  chevron_left: 'chevron-left',
+  ios: 'apple',
+};
+
+export function Icon({ name, size = 24, color = '#64748b', style }) {
+  const mappedIcon = iconMap[name] || name;
+  return (
+    <MaterialCommunityIcons name={mappedIcon} size={size} color={color} style={style} />
+  );
+}
